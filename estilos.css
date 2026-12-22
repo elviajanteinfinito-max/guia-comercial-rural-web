@@ -15,3 +15,4 @@ body{font-family:Arial,sans-serif;margin:0;padding:16px;background:#fff;color:#2
 .lista li{margin:0 0 6px;break-inside:avoid}
 .lista a{color:#1a73e8;text-decoration:none}.lista a:hover{text-decoration:underline}
 @media(max-width:600px){body{padding:10px}.cabecera h1{font-size:20px}}
+
