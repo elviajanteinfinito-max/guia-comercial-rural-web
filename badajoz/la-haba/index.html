@@ -5,93 +5,94 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GUIA COMERCIAL RURAL - LA HABA</title>
 <style>
-  body { background-color: #FFFFCC; font-family: Calibri, Arial, sans-serif; margin: 0; padding: 20px 28px; color: #000000; }
-  header { text-align: center; margin-bottom: 24px; }
-  h1 { font-family: "Times New Roman", Georgia, serif; font-size: 46px; font-weight: bold; letter-spacing: 1px; margin: 0 0 8px 0; text-transform: uppercase; }
-  .subtitulo { font-size: 20px; font-weight: bold; color: #990000; margin-bottom: 18px; }
-  .controles { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 0 auto 10px auto; }
-  input, select { padding: 8px 12px; font-size: 16px; font-family: Calibri, Arial, sans-serif; border: 2px solid #000000; background-color: #FFFFFF; color: #000000; }
-  #buscador { width: 260px; }
-  #filtroCategoria { min-width: 240px; }
-  #grid-negocios { display: grid; grid-template-columns: repeat(3, minmax(280px, 1fr)); gap: 22px; max-width: 1380px; margin: 22px auto 0 auto; }
-  @media (max-width: 980px) { #grid-negocios { grid-template-columns: repeat(2, minmax(260px, 1fr)); } }
-  @media (max-width: 650px) { #grid-negocios { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
-  .tarjeta { background-color: #FFFFCC; border: 3px solid #000000; padding: 18px 16px 20px 16px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
-  .tarjeta.oculta { display: none; }
-  .pob { font-size: 22px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; }
-  .cat { font-size: 20px; font-weight: bold; color: #003399; margin-bottom: 8px; }
-  .nom { font-size: 19px; font-weight: bold; margin-bottom: 8px; }
-  .card-addr, .dir, .tel { font-size: 16px; margin-bottom: 6px; }
-  .card-img { display: block; width: 100%; max-height: 200px; object-fit: cover; margin: 10px auto 6px auto; border-radius: 4px; }
-  .mapa a { display: inline-block; margin-top: 8px; font-size: 16px; font-weight: bold; color: #006600; text-decoration: none; }
-  .mapa a:hover { text-decoration: underline; }
+body { background-color: #FFFFCC; font-family: Calibri, Arial, sans-serif; margin: 0; padding: 20px 28px; color: #000000; }
+header { text-align: center; margin-bottom: 24px; }
+h1 { font-family: "Times New Roman", Georgia, serif; font-size: 46px; font-weight: bold; letter-spacing: 1px; margin: 0 0 8px 0; text-transform: uppercase; }
+.subtitulo { font-size: 20px; font-weight: bold; color: #990000; margin-bottom: 18px; }
+.controles { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 0 auto 10px auto; }
+input, select { padding: 8px 12px; font-size: 16px; font-family: Calibri, Arial, sans-serif; border: 2px solid #000000; background-color: #FFFFFF; color: #000000; }
+#buscador { width: 260px; }
+#filtroCategoria { min-width: 240px; }
+#grid-negocios { display: grid; grid-template-columns: repeat(3, minmax(280px, 1fr)); gap: 22px; max-width: 1380px; margin: 22px auto 0 auto; }
+@media (max-width: 980px) { #grid-negocios { grid-template-columns: repeat(2, minmax(260px, 1fr)); } }
+@media (max-width: 650px) { #grid-negocios { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+.tarjeta { background-color: #FFFFCC; border: 3px solid #000000; padding: 18px 16px 20px 16px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
+.tarjeta.oculta { display: none; }
+.pob { font-size: 22px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; }
+.cat { font-size: 20px; font-weight: bold; color: #003399; margin-bottom: 8px; }
+.nom { font-size: 19px; font-weight: bold; margin-bottom: 8px; }
+.card-addr, .dir, .tel { font-size: 16px; margin-bottom: 6px; }
+.card-img { display: block; width: 100%; max-height: 200px; object-fit: cover; margin: 10px auto 6px auto; border-radius: 4px; }
+.mapa a { display: inline-block; margin-top: 8px; font-size: 16px; font-weight: bold; color: #006600; text-decoration: none; }
+.mapa a:hover { text-decoration: underline; }
+.barra-inicio { max-width: 1380px; margin: 0 auto; text-align: left; }
+.btn-inicio { display: inline-block; padding: 8px 26px; font-family: Calibri, Arial, sans-serif; font-size: 18px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #000000; background-color: #FFFFFF; border: none; text-decoration: none; cursor: pointer; }
+.btn-inicio:hover, .btn-inicio:focus { text-decoration: underline; }
 </style>
 </head>
 <body>
 <header>
-  <h1>GUIA COMERCIAL RURAL - LA HABA</h1>
-  <div class="subtitulo">La Haba se extiende a caballo entre La Serena y las Vegas Altas. Dicen que su nombre procede de la célebre leguminosa que se cultivaba con abundancia en estas tierras de Badajoz. Su Iglesia de San Juan Bautista es un hermoso templo que, curiosamente, acoge una talla del siglo XVI de la Virgen de la Valvanera, patrona de La Rioja, algo que podría ser indicativo de la actividad trashumante que existió entre tierras riojanas y extremeñas. A 9 kilómetros de La Haba encontraremos un puente romano de 6 arcos de medio punto sobre el río Ortigas. Otros testimonios que constatan la existencia de asentamientos remotos son las tumbas antropomorfas, posiblemente íberas, excavadas en la roca que proliferan en las inmediaciones.</div>
+<h1>GUIA COMERCIAL RURAL - LA HABA</h1>
+<div class="subtitulo">La Haba se extiende a caballo entre La Serena y las Vegas Altas. Dicen que su nombre procede de la célebre leguminosa que se cultivaba con abundancia en estas tierras de Badajoz. Su Iglesia de San Juan Bautista es un hermoso templo que, curiosamente, acoge una talla del siglo XVI de la Virgen de la Valvanera, patrona de La Rioja, algo que podría ser indicativo de la actividad trashumante que existió entre tierras riojanas y extremeñas. A 9 kilómetros de La Haba encontraremos un puente romano de 6 arcos de medio punto sobre el río Ortigas. Otros testimonios que constatan la existencia de asentamientos remotos son las tumbas antropomorfas, posiblemente íberas, excavadas en la roca que proliferan en las inmediaciones.</div>
 </header>
+<div class="barra-inicio">
+<a class="btn-inicio" href="https://guia-comercial-rural.vercel.app/">INICIO</a>
+</div>
 <div id="grid-negocios">
-  <article class="tarjeta" data-pob="la haba" data-cat="bares y tabernas" data-txt="la haba bares y tabernas el doblao ">
-    <div>
-      <div class="pob">La Haba</div>
-      <div class="cat">Hosteleria</div>
-      <div class="nom">Restaurante El Doblao</div>
-      <div class="card-addr">Avenida de la Constitucion</div>
-    </div>
-    <div class="mapa"><a href="https://maps.app.goo.gl/RfstvDtR9bU95Fw56" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-  </article>
-  <article class="tarjeta" data-pob="la haba" data-cat="bares y tabernas" data-txt="la haba bares y tabernas la parrilla ">
-    <div>
-      <div class="pob">La Haba</div>
-      <div class="cat">Hosteleria</div>
-      <div class="nom">Cafe - Bar La Parrilla</div>
-      <div class="card-addr">Traseras de Cantarranas 32</div>
-
-    </div>
-    <div class="mapa"><a href="https://www.google.com/maps/search/?api=1&amp;query=La%20Parrilla%2C%20La%20Haba%2C%20Badajoz" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-  </article>
-  <article class="tarjeta" data-pob="la haba" data-cat="alojamiento" data-txt="la haba alojamiento albergue ">
-    <div>
-      <div class="pob">La Haba</div>
-      <div class="cat">Alojamiento</div>
-      <div class="nom">Albergue La Haba</div>
-      <div class="card-addr">Avenida La Serena 1</div>
-
-    </div>
-    <div class="mapa"><a href="https://maps.app.goo.gl/SfSBXUc7tM5mcK8Y6" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-  </article>
-  <article class="tarjeta" data-pob="la haba" data-cat="alojamiento" data-txt="la haba alojamiento los pilones ">
-    <div>
-      <div class="pob">La Haba</div>
-      <div class="cat">Alojamiento</div>
-      <div class="nom">Casa Rural Los Pilones</div>
-      <div class="card-addr">Arroyo de Los Pilones</div>
-
-    </div>
-    <div class="mapa"><a href="https://maps.app.goo.gl/tEAwqckAcuC6KZuFA" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-  </article>
-  <article class="tarjeta" data-pob="la haba" data-cat="farmacias y salud" data-txt="la haba farmacias y salud farmacia gomez-coronado casillas ">
-    <div>
-      <div class="pob">La Haba</div>
-      <div class="cat">Farmacia</div>
-      <div class="nom">Farmacia Gomez-Coronado Casillas</div>
-      <div class="card-addr">Plazuela 5</div>
-
-    </div>
-    <div class="mapa"><a href="https://www.google.com/maps/search/?api=1&amp;query=Farmacia%20G%C3%B3mez-Coronado%20Casillas%2C%20La%20Haba%2C%20Badajoz" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-  </article>
-  <article class="tarjeta" data-pob="la haba" data-cat="supermercados y alimentacion" data-txt="la haba supermercados y alimentacion coviran ">
-    <div>
-      <div class="pob">La Haba</div>
-      <div class="cat">Alimentacion</div>
-      <div class="nom">Supermercado Coviran</div>
-      <div class="card-addr">Peña 9</div>
-
-    </div>
-    <div class="mapa"><a href="https://www.google.com/maps/search/?api=1&amp;query=Covir%C3%A1n%2C%20La%20Haba%2C%20Badajoz" target="_blank" rel="noopener">Ver en Google Maps</a></div>
-  </article>
+<article class="tarjeta" data-pob="la haba" data-cat="bares y tabernas" data-txt="la haba bares y tabernas el doblao ">
+<div>
+<div class="pob">La Haba</div>
+<div class="cat">Hosteleria</div>
+<div class="nom">Restaurante El Doblao</div>
+<div class="card-addr">Avenida de la Constitucion</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/RfstvDtR9bU95Fw56" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="la haba" data-cat="bares y tabernas" data-txt="la haba bares y tabernas la parrilla ">
+<div>
+<div class="pob">La Haba</div>
+<div class="cat">Hosteleria</div>
+<div class="nom">Cafe - Bar La Parrilla</div>
+<div class="card-addr">Traseras de Cantarranas 32</div>
+</div>
+<div class="mapa"><a href="https://www.google.com/maps/search/?api=1&amp;query=La%20Parrilla%2C%20La%20Haba%2C%20Badajoz" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="la haba" data-cat="alojamiento" data-txt="la haba alojamiento albergue ">
+<div>
+<div class="pob">La Haba</div>
+<div class="cat">Alojamiento</div>
+<div class="nom">Albergue La Haba</div>
+<div class="card-addr">Avenida La Serena 1</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/SfSBXUc7tM5mcK8Y6" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="la haba" data-cat="alojamiento" data-txt="la haba alojamiento los pilones ">
+<div>
+<div class="pob">La Haba</div>
+<div class="cat">Alojamiento</div>
+<div class="nom">Casa Rural Los Pilones</div>
+<div class="card-addr">Arroyo de Los Pilones</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/tEAwqckAcuC6KZuFA" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="la haba" data-cat="farmacias y salud" data-txt="la haba farmacias y salud farmacia gomez-coronado casillas ">
+<div>
+<div class="pob">La Haba</div>
+<div class="cat">Farmacia</div>
+<div class="nom">Farmacia Gomez-Coronado Casillas</div>
+<div class="card-addr">Plazuela 5</div>
+</div>
+<div class="mapa"><a href="https://www.google.com/maps/search/?api=1&amp;query=Farmacia%20G%C3%B3mez-Coronado%20Casillas%2C%20La%20Haba%2C%20Badajoz" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="la haba" data-cat="supermercados y alimentacion" data-txt="la haba supermercados y alimentacion coviran ">
+<div>
+<div class="pob">La Haba</div>
+<div class="cat">Alimentacion</div>
+<div class="nom">Supermercado Coviran</div>
+<div class="card-addr">Peña 9</div>
+</div>
+<div class="mapa"><a href="https://www.google.com/maps/search/?api=1&amp;query=Covir%C3%A1n%2C%20La%20Haba%2C%20Badajoz" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
 </div>
 </body>
 </html>
