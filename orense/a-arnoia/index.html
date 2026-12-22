@@ -1,20 +1,136 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Arnoia (Orense) · Guía Comercial Rural</title>
-<link rel="stylesheet" href="../../estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUIA COMERCIAL RURAL - A ARNOIA</title>
+<style>
+body { background-color: #FFFFCC; font-family: Calibri, Arial, sans-serif; margin: 0; padding: 20px 28px; color: #000000; }
+header { text-align: center; margin-bottom: 24px; }
+h1 { font-family: "Times New Roman", Georgia, serif; font-size: 46px; font-weight: bold; letter-spacing: 1px; margin: 0 0 8px 0; text-transform: uppercase; }
+.subtitulo { font-size: 20px; font-weight: bold; color: #990000; margin-bottom: 18px; }
+.controles { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 0 auto 10px auto; }
+input, select { padding: 8px 12px; font-size: 16px; font-family: Calibri, Arial, sans-serif; border: 2px solid #000000; background-color: #FFFFFF; color: #000000; }
+#buscador { width: 260px; }
+#filtroCategoria { min-width: 240px; }
+#grid-negocios { display: grid; grid-template-columns: repeat(3, minmax(280px, 1fr)); gap: 22px; max-width: 1380px; margin: 22px auto 0 auto; }
+@media (max-width: 980px) { #grid-negocios { grid-template-columns: repeat(2, minmax(260px, 1fr)); } }
+@media (max-width: 650px) { #grid-negocios { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+.tarjeta { background-color: #FFFFCC; border: 3px solid #000000; padding: 18px 16px 20px 16px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
+.tarjeta.oculta { display: none; }
+.pob { font-size: 22px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; }
+.cat { font-size: 20px; font-weight: bold; color: #003399; margin-bottom: 8px; }
+.nom { font-size: 19px; font-weight: bold; margin-bottom: 8px; }
+.card-addr, .dir, .tel { font-size: 16px; margin-bottom: 6px; }
+.card-img { display: block; width: 100%; max-height: 200px; object-fit: cover; margin: 10px auto 6px auto; border-radius: 4px; }
+.mapa a { display: inline-block; margin-top: 8px; font-size: 16px; font-weight: bold; color: #006600; text-decoration: none; }
+.mapa a:hover { text-decoration: underline; }
+.barra-inicio { max-width: 1380px; margin: 0 auto; text-align: left; }
+.btn-inicio { display: inline-block; padding: 8px 26px; font-family: Calibri, Arial, sans-serif; font-size: 18px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #000000; background-color: #FFFFFF; border: none; text-decoration: none; cursor: pointer; }
+.btn-inicio:hover, .btn-inicio:focus { text-decoration: underline; }
+</style>
 </head>
 <body>
-<div class="contenedor">
-<div class="migas"><a href="../../">Inicio</a> › <a href="../">Orense</a> › A Arnoia</div>
-<div class="cabecera"><h1>A Arnoia</h1><p>Orense</p></div>
-<div class="bloque">
-<h2>Comercios y servicios</h2>
-<!-- CONTENIDO DEL MUNICIPIO -->
-<p>Próximamente: comercios y servicios de A Arnoia.</p>
+<header>
+<h1>GUIA COMERCIAL RURAL - A ARNOIA</h1>
+<div class="subtitulo">A Arnoia es un municipio y parroquia española de la provincia de Orense, comunidad autónoma de Galicia. Pertenece a la comarca del Ribeiro.A Arnoia extiende sus dominios en la confluencia de los ríos Miño y Arnoia. Este último atraviesa el municipio y le otroga su nombre. Concello pequeño (apenas 20 kilómetros cuadrados), con una única parroquia, San Salvador, donde destaca la iglesia parroquial fundada en 1612, que conserva en la fachada una hermosa ventana románica procedente del tempo primitivo y cuyo retablo es obra de un carpintero local. Cerca de la iglesia, la casa del priorato, hoy rectoral, del antiguo monasterio de San Salvador de Arnoia, que dependía del de Celanova y que ostenta las armas de la abadía fundada por San Rosendo. El valle del Arnoia, con sus viñas y su accidentado cauce, ofrece lugares únicos dentro del municipio, como el bosque de A Peneda, con abundantes sobreiras (alcornoques) y las fábricas de electricidad recuperadas; o como sus múltiples áreas recreativas: Inquiau, en el medio del río; As Poldras, tras pasar el puente medieval de Oliveira, y Os Castelos, islotes graníticos en la desembocadura del río.</div>
+</header>
+<div class="barra-inicio">
+<a class="btn-inicio" href="https://guia-comercial-rural.vercel.app/">INICIO</a>
 </div>
+<div id="grid-negocios">
+<article class="tarjeta" data-pob="a arnoia" data-cat="hosteleria" data-txt="a arnoia bar a manola ">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Hosteleria</div>
+<div class="nom">Bar A Manola</div>
+<div class="card-addr">Carretera OU-402</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/kgpH2CTPW8WFvwCb7" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="hosteleria" data-txt="a arnoia meson a lareira ">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Hosteleria</div>
+<div class="nom">Meson A lareira</div>
+<div class="card-addr">A Reza s/n</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/rmaFWgMR8hXwtS2h6" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="hosteleria" data-txt="a arnoia bar industrial ">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Hosteleria</div>
+<div class="nom">Bar Industrial</div>
+<div class="card-addr">Lugar Laxa 6</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/2zmrQ16ZXB8VHBnq9" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="hosteleria" data-txt="a arnoia a orens pola vella ">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Hosteleria</div>
+<div class="nom">Bar A Orens Pola Vella</div>
+<div class="card-addr">Estrada de Ribadavia 58</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/RbjdUpjzXpaiqM8h6" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="alojamiento" data-txt="a arnoia casa rural a chairiña">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Alojamiento</div>
+<div class="nom">Casa Rural A Chairiña</div>
+<div class="card-addr">Camino Barcelo 1</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/sDv8HziXiD2qE2kZ6" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="alojamiento" data-txt="a arnoia balneario arnoia">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Alojamiento</div>
+<div class="nom">Balneario Arnoia</div>
+<div class="card-addr">Acceso Vila Termal 1</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/LtfYRK9KEQ4zBFyn7" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="alojamiento" data-txt="a arnoia hotel rural abadia caldaria">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Alojamiento</div>
+<div class="nom">Hotel Rural Abadia Caldaria</div>
+<div class="card-addr">Rua Outeiro Cruz</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/BF2w3r1SMWFwZiiY8" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="alojamiento" data-txt="a arnoia a casa da reza">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Alojamiento</div>
+<div class="nom">A Casa da Reza</div>
+<div class="card-addr">Lugar</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/rPUpPB1ketQTB3vF9" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="farmacia" data-txt="a arnoia farmacia arnoia">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Farmacia</div>
+<div class="nom">Farmacia Arnoia</div>
+<div class="card-addr">Estrada de Ribadavia 68</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/Hhm6CE5HDbAC1ynN9" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+<article class="tarjeta" data-pob="a arnoia" data-cat="alimentacion" data-txt="a arnoia alimentacion a manola">
+<div>
+<div class="pob">A Arnoia</div>
+<div class="cat">Alimentacion</div>
+<div class="nom">Alimentacion A Manola</div>
+<div class="card-addr">Carretera OU-402</div>
+</div>
+<div class="mapa"><a href="https://maps.app.goo.gl/wVufwTM6j46WSvrk7" target="_blank" rel="noopener">Ver en Google Maps</a></div>
+</article>
+
 </div>
 </body>
 </html>
+
