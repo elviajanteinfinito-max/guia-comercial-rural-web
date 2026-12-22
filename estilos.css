@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;padding:16px;background:#fff;color:#212121}
+.contenedor{max-width:1040px;margin:0 auto}
+.cabecera{text-align:center;margin-bottom:18px;padding-bottom:12px;border-bottom:4px solid #fdd835}
+.cabecera h1{margin:0;font-size:26px;font-weight:700;letter-spacing:.5px;color:#1f1f1f}
+.cabecera p{margin:6px 0 0;color:#555}
+.migas{font-size:14px;margin-bottom:16px;color:#555}
+.migas a{color:#1a73e8;text-decoration:none}.migas a:hover{text-decoration:underline}
+.bloque{background:#f7f7f7;border:1px solid #e0e0e0;border-radius:8px;padding:14px;margin-bottom:14px}
+.bloque h2{margin:0 0 8px;font-size:18px}
+.bloque h3{margin:16px 0 6px;font-size:16px}
+.negocios{columns:2 260px;column-gap:24px;list-style:disc;padding-left:20px;margin:0}
+.negocios li{margin:0 0 4px;break-inside:avoid}
+.lista{columns:3 220px;column-gap:24px;list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 6px;break-inside:avoid}
+.lista a{color:#1a73e8;text-decoration:none}.lista a:hover{text-decoration:underline}
+@media(max-width:600px){body{padding:10px}.cabecera h1{font-size:20px}}
