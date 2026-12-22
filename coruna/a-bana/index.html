@@ -1,20 +1,221 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Baña (Coruña) · Guía Comercial Rural</title>
-<link rel="stylesheet" href="../../estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUIA COMERCIAL RURAL - A BAÑA</title>
+<style>
+body { background-color: #FFFFCC; font-family: Calibri, Arial, sans-serif; margin: 0; padding: 20px 28px; color: #000000; }
+header { text-align: center; margin-bottom: 24px; }
+h1 { font-family: "Times New Roman", Georgia, serif; font-size: 46px; font-weight: bold; letter-spacing: 1px; margin: 0 0 8px 0; text-transform: uppercase; }
+.subtitulo { font-size: 20px; font-weight: bold; color: #990000; margin-bottom: 18px; }
+.controles { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 0 auto 10px auto; }
+input, select { padding: 8px 12px; font-size: 16px; font-family: Calibri, Arial, sans-serif; border: 2px solid #000000; background-color: #FFFFFF; color: #000000; }
+#buscador { width: 260px; }
+#filtroCategoria { min-width: 240px; }
+#grid-negocios { display: grid; grid-template-columns: repeat(3, minmax(280px, 1fr)); gap: 22px; max-width: 1380px; margin: 22px auto 0 auto; }
+@media (max-width: 980px) { #grid-negocios { grid-template-columns: repeat(2, minmax(260px, 1fr)); } }
+@media (max-width: 650px) { #grid-negocios { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+.tarjeta { background-color: #FFFFCC; border: 3px solid #000000; padding: 18px 16px 20px 16px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
+.tarjeta.oculta { display: none; }
+.pob { font-size: 22px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; }
+.cat { font-size: 20px; font-weight: bold; color: #003399; margin-bottom: 8px; }
+.nom { font-size: 19px; font-weight: bold; margin-bottom: 8px; }
+.card-addr, .dir, .tel { font-size: 16px; margin-bottom: 6px; }
+.card-img { display: block; width: 100%; max-height: 200px; object-fit: cover; margin: 10px auto 6px auto; border-radius: 4px; }
+.mapa a { display: inline-block; margin-top: 8px; font-size: 16px; font-weight: bold; color: #006600; text-decoration: none; }
+.mapa a:hover { text-decoration: underline; }
+.barra-inicio { max-width: 1380px; margin: 0 auto; text-align: left; }
+.btn-inicio { display: inline-block; padding: 8px 26px; font-family: Calibri, Arial, sans-serif; font-size: 18px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #000000; background-color: #FFFFFF; border: none; text-decoration: none; cursor: pointer; }
+.btn-inicio:hover, .btn-inicio:focus { text-decoration: underline; }
+</style>
 </head>
 <body>
-<div class="contenedor">
-<div class="migas"><a href="../../">Inicio</a> › <a href="../">Coruña</a> › A Baña</div>
-<div class="cabecera"><h1>A Baña</h1><p>Coruña</p></div>
-<div class="bloque">
-<h2>Comercios y servicios</h2>
-<!-- CONTENIDO DEL MUNICIPIO -->
-<p>Próximamente: comercios y servicios de A Baña.</p>
+<header>
+<h1>GUIA COMERCIAL RURAL - A BAÑA</h1>
+<div class="subtitulo">Expandido a lo largo de tres valles (Portalaxe, Central y A Barcala), este municipio de la comarca interior de Barcala es riquísimo en vestigios prehistóricos y atesora un importante número de joyas arquitectónicas desde el medievo. Los paisanos darán noticia de petroglifos en las aldeas de Carballeira y Ferreiros. El castro de Santa María de Troitosende es vestigio de nuestros antepasados milenarios.
+La capital, San Vicenzo da Baña dispone en la aldea de Castro de una iglesia parroquial con reloj de sol en un costado. El arte religioso despunta en el conjunto parroquial de San Miguel de Cabanas, la iglesia barroca (con torre neoclásica) de Santa María de Ordoeste y la también barroca iglesia de San Pedro de Fiopáns. Por último, los pazos de Leis (siglo XVI) y Ferraces (semiderruido, pero con arcos, escudo y puertas), así como los hórreos de San Salvador da Ermida.</div>
+</header>
+<div class="barra-inicio">
+<a class="btn-inicio" href="https://guia-comercial-rural.vercel.app/">INICIO</a>
 </div>
+<div id="grid-negocios">
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Parrillada O Barro</div>
+                <div class="dir">Barro Abaixo 25</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Parrillada%20O%20Barro%2C%20Barro%20Abaixo%2C%2025%2C%20A%20Ba%C3%B1a%2C%20A%20Coru%C3%B1a%2C%20Espa%C3%B1a" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+        </div>
+
+        <div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Restaurante Begomar</div>
+                <div class="dir">Barreiros 7</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Begomar%2C%20Barreiros%2C%207%2C%20A%20Ba%C3%B1a%2C%20A%20Coru%C3%B1a%2C%20Espa%C3%B1a" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+        </div>
+
+        <div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Restaurante Casa Salvador</div>
+                <div class="dir">Lugar de Seoane 23</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Casa%20Salvador%2C%20Lugar%20de%20Seoane%2C%2023%2C%20A%20Ba%C3%B1a%2C%20A%20Coru%C3%B1a%2C%20Espa%C3%B1a" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+
+</div>
+
+ <div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Cafe-Bar O Muiño</div>
+                <div class="dir">Rua de Castelao 1</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/syjJKU69xR4uqjV29" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Restaurante O Arranca</div>
+                <div class="dir">Cruceiro s/n</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/PTvs8Bwy6ywh2rTM6" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Bar Fortuna</div>
+                <div class="dir">Rua Rosalia de Castro</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/5nWcsDCa9jVDYV5o7" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Parrillada O Val de Barcala</div>
+                <div class="dir">Espiño 11</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/EJQvBKvByPkqCnBA9" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alojamiento">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Alojamiento</div>
+                <div class="nom">Casa do Vinculeiro</div>
+                <div class="dir">Paredes 5</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/J9uzogv6zp4od4Em6" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alojamiento">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Alojamiento</div>
+                <div class="nom">Casa do Folgo</div>
+                <div class="dir">Cotobade 25</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/3R9GPn35VExsDBBy8" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Farmacia">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Farmacia</div>
+                <div class="nom">Farmacia Pilar Gomez Antelo</div>
+                <div class="dir">Rua Xacinto Rodriguez</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/Q6g3sDpvAVxeLmZc6" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Farmacia">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Farmacia</div>
+                <div class="nom">Farmacia Graciela Santos Fajardo</div>
+                <div class="dir">Praza do Concello 3</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/uJsXas8gpzJTDAy87" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Farmacia">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Farmacia</div>
+                <div class="nom">Farmacia Almozara Suarez Fajardo</div>
+                <div class="dir">Barcala</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/64Y4tjB6bdnQL3v36" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A BAÑA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Carrefour Express</div>
+                <div class="dir">Carretera LC-444</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/fEadLN42suAgbwFd7" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+
+
+
+
 </div>
 </body>
 </html>
+
