@@ -1,20 +1,113 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Bola (Orense) · Guía Comercial Rural</title>
-<link rel="stylesheet" href="../../estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUIA COMERCIAL RURAL - A BOLA</title>
+<style>
+body { background-color: #FFFFCC; font-family: Calibri, Arial, sans-serif; margin: 0; padding: 20px 28px; color: #000000; }
+header { text-align: center; margin-bottom: 24px; }
+h1 { font-family: "Times New Roman", Georgia, serif; font-size: 46px; font-weight: bold; letter-spacing: 1px; margin: 0 0 8px 0; text-transform: uppercase; }
+.subtitulo { font-size: 20px; font-weight: bold; color: #990000; margin-bottom: 18px; }
+.controles { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 0 auto 10px auto; }
+input, select { padding: 8px 12px; font-size: 16px; font-family: Calibri, Arial, sans-serif; border: 2px solid #000000; background-color: #FFFFFF; color: #000000; }
+#buscador { width: 260px; }
+#filtroCategoria { min-width: 240px; }
+#grid-negocios { display: grid; grid-template-columns: repeat(3, minmax(280px, 1fr)); gap: 22px; max-width: 1380px; margin: 22px auto 0 auto; }
+@media (max-width: 980px) { #grid-negocios { grid-template-columns: repeat(2, minmax(260px, 1fr)); } }
+@media (max-width: 650px) { #grid-negocios { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+.tarjeta { background-color: #FFFFCC; border: 3px solid #000000; padding: 18px 16px 20px 16px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
+.tarjeta.oculta { display: none; }
+.pob { font-size: 22px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; }
+.cat { font-size: 20px; font-weight: bold; color: #003399; margin-bottom: 8px; }
+.nom { font-size: 19px; font-weight: bold; margin-bottom: 8px; }
+.card-addr, .dir, .tel { font-size: 16px; margin-bottom: 6px; }
+.card-img { display: block; width: 100%; max-height: 200px; object-fit: cover; margin: 10px auto 6px auto; border-radius: 4px; }
+.mapa a { display: inline-block; margin-top: 8px; font-size: 16px; font-weight: bold; color: #006600; text-decoration: none; }
+.mapa a:hover { text-decoration: underline; }
+.barra-inicio { max-width: 1380px; margin: 0 auto; text-align: left; }
+.btn-inicio { display: inline-block; padding: 8px 26px; font-family: Calibri, Arial, sans-serif; font-size: 18px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #000000; background-color: #FFFFFF; border: none; text-decoration: none; cursor: pointer; }
+.btn-inicio:hover, .btn-inicio:focus { text-decoration: underline; }
+</style>
 </head>
 <body>
-<div class="contenedor">
-<div class="migas"><a href="../../">Inicio</a> › <a href="../">Orense</a> › A Bola</div>
-<div class="cabecera"><h1>A Bola</h1><p>Orense</p></div>
-<div class="bloque">
-<h2>Comercios y servicios</h2>
-<!-- CONTENIDO DEL MUNICIPIO -->
-<p>Próximamente: comercios y servicios de A Bola.</p>
+<header>
+<h1>GUIA COMERCIAL RURAL - A BOLA</h1>
+<div class="subtitulo">A Bola un conjunto de belleza vegetal entre el mundo rural gallego. El maíz, el trigo, el centeno y las patatas se esparcen por sus campos de cultivo mientras los bosques le entregan a la villa un espectacular paisaje y las castañas de las que presume. Los ríos tampoco se quieren perder esta localidad, y tanto el Arnoia como el Orille le dedican una playa fluvial. Ella sola convierte una parte de la villa en una hermosa zona de descanso y baño.
+Este magnífico lugar entre verdes valles solo ‘pierde los papeles’ dos veces al año; en las fiestas patronales y en el Día de la Patria Gallega. La población se multiplica y A Bola se convierte en un espacio de unión de visitantes y vecinos. Días de fraternidad en los que que comparten juntos las verbenas, las procesiones y la tradición. El día de la Patria Gallega, sin embargo, la bella naturaleza y el cielo de A Bola estallan en miles de colores en los fuegos que tienen como momento cumbre la denominada quema de la fachada de la catedral en la plaza del Obradoiro.
+La subida al Furriolo, por otro lado, es uno de los eventos más importantes del municipio, se trata de un rally gallego anual, en el que las carreteras se visten de velocidad para  albergar a los cientos de participantes que se disputan su hegemonía en el poco asfalto que queda entre tanta belleza vegetal.
+Un conjunto de paz y tranquilidad que hace que Orense descanse en A Bola, olvidando la ciudad para sumergirse entre la Galicia más genuina y verde.</div>
+</header>
+<div class="barra-inicio">
+<a class="btn-inicio" href="https://guia-comercial-rural.vercel.app/">INICIO</a>
 </div>
+<div id="grid-negocios">
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BOLA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">A Forxa do Anton</div>
+                <div class="dir">Aldea Moreira 2</div>
+            </div>
+            <div class="card-bottom">
+                <a class="btn-mapa" href="https://www.google.com/maps/search/?api=1&query=A%20Forxa%20do%20Anton%2C%20Aldea%20Moreira%2C%202%2C%2032812%2C%20Ourense%2C%20Espana" target="_blank" rel="noopener noreferrer">VER MAPA</a>
+            </div>
+
+          </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A BOLA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Cafe Bar Ruta 15</div>
+                <div class="dir">Podentes 27</div>
+            </div>
+            <div class="card-bottom">
+                <a class="btn-mapa" href="https://maps.app.goo.gl/X1hCx8UPkgSb1kFU8" target="_blank" rel="noopener noreferrer">VER MAPA</a>
+            </div>
+
+          </div>
+
+        
+
+
+      
+ 
+
+<div class="tarjeta" data-categoria="Alojamiento">
+            <div>
+                <div class="pob">A BOLA</div>
+                <div class="cat">Alojamiento</div>
+                <div class="nom">A Casiña do Rio</div>
+                <div class="dir">Berredo</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://maps.app.goo.gl/mUBqhDHSejAzWbJB6" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+
+
+<div class="tarjeta" data-categoria="Farmacia">
+            <div>
+                <div class="pob">A BOLA</div>
+                <div class="cat">Farmacia</div>
+                <div class="nom">Farmacia A Bola</div>
+                <div class="dir">Podentes 33</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/Z61UFHYQujocmLWr7" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+
+
+
+
 </div>
 </body>
 </html>
+
