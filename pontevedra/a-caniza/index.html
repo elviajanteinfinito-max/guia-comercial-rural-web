@@ -1,27 +1,363 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Cañiza (Pontevedra) · Guía Comercial Rural</title>
-<link rel="stylesheet" href="../../estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUIA COMERCIAL RURAL - A CAÑIZA</title>
+<style>
+body { background-color: #FFFFCC; font-family: Calibri, Arial, sans-serif; margin: 0; padding: 20px 28px; color: #000000; }
+header { text-align: center; margin-bottom: 24px; }
+h1 { font-family: "Times New Roman", Georgia, serif; font-size: 46px; font-weight: bold; letter-spacing: 1px; margin: 0 0 8px 0; text-transform: uppercase; }
+.subtitulo { font-size: 20px; font-weight: bold; color: #990000; margin-bottom: 18px; }
+.controles { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 0 auto 10px auto; }
+input, select { padding: 8px 12px; font-size: 16px; font-family: Calibri, Arial, sans-serif; border: 2px solid #000000; background-color: #FFFFFF; color: #000000; }
+#buscador { width: 260px; }
+#filtroCategoria { min-width: 240px; }
+#grid-negocios { display: grid; grid-template-columns: repeat(3, minmax(280px, 1fr)); gap: 22px; max-width: 1380px; margin: 22px auto 0 auto; }
+@media (max-width: 980px) { #grid-negocios { grid-template-columns: repeat(2, minmax(260px, 1fr)); } }
+@media (max-width: 650px) { #grid-negocios { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+.tarjeta { background-color: #FFFFCC; border: 3px solid #000000; padding: 18px 16px 20px 16px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
+.tarjeta.oculta { display: none; }
+.pob { font-size: 22px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; }
+.cat { font-size: 20px; font-weight: bold; color: #003399; margin-bottom: 8px; }
+.nom { font-size: 19px; font-weight: bold; margin-bottom: 8px; }
+.card-addr, .dir, .tel { font-size: 16px; margin-bottom: 6px; }
+.card-img { display: block; width: 100%; max-height: 200px; object-fit: cover; margin: 10px auto 6px auto; border-radius: 4px; }
+.mapa a { display: inline-block; margin-top: 8px; font-size: 16px; font-weight: bold; color: #006600; text-decoration: none; }
+.mapa a:hover { text-decoration: underline; }
+.barra-inicio { max-width: 1380px; margin: 0 auto; text-align: left; }
+.btn-inicio { display: inline-block; padding: 8px 26px; font-family: Calibri, Arial, sans-serif; font-size: 18px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #000000; background-color: #FFFFFF; border: none; text-decoration: none; cursor: pointer; }
+.btn-inicio:hover, .btn-inicio:focus { text-decoration: underline; }
+</style>
 </head>
 <body>
-<div class="contenedor">
-<div class="migas"><a href="../../">Inicio</a> › <a href="../">Pontevedra</a> › A Cañiza</div>
-<div class="cabecera"><h1>A Cañiza</h1><p>Pontevedra</p></div>
-<div class="bloque">
-<h2>Comercios y servicios</h2>
-<!-- CONTENIDO DEL MUNICIPIO -->
-<h3>Alimentación (1)</h3>
-<ul class="negocios">
-<li>Dia</li>
-</ul>
-<h3>Hostelería (1)</h3>
-<ul class="negocios">
-<li>Imperio</li>
-</ul>
+<header>
+<h1>GUIA COMERCIAL RURAL - A CAÑIZA</h1>
+<div class="subtitulo">A Cañiza un término municipal del que forman parte nueve parroquias. Por aquí viajaba Doña Urraca, reina de Galicia en el siglo XII, y en su honor bautizaron su más famoso sendero, el Camino de la Reina, o Camiño da Raiña, a lo largo del cual había una red de depósitos de nieve, o neveras, para que el pescado del mar pudiera llegar a su destino en el interior en mejores condiciones. Qué pensaría la Reina Urraca si viera ahora la red de carreteras que unen grandes ciudades o las propias calles de A Cañiza, las balconadas de cristal del Ayuntamiento, que permiten que entre el sol sin temor a la pérdida energética, o una de nuestras neveras de ahora, llena de productos de todo el mundo.</div>
+</header>
+<div class="barra-inicio">
+<a class="btn-inicio" href="https://guia-comercial-rural.vercel.app/">INICIO</a>
 </div>
+<div id="grid-negocios">
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Cafeteria Kenia</div>
+                <div class="dir">Rua Progreso 13</div>
+            </div>
+            <div class="card-bottom">
+                <a class="btn-mapa" href=  "https://www.google.com/maps/search/?api=1&query=Cafeteria%20KENIA%2C%20Rua%20Progreso%2C%2013%2C%2036880%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener noreferrer">VER MAPA</a>
+            </div>
+
+          </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A Cañiza</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Restaurante Bonsai</div>
+                <div class="dir">A Cañiza</div>
+            </div>
+            <div class="card-bottom">
+                <a class="btn-mapa" href="https://www.google.com/maps/search/?api=1&query=Restaurante%20Bonsai%2C%2036886%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener noreferrer">VER MAPA</a>
+            </div>
+
+          </div>
+
+        
+
+
+      
+ 
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Xatome</div>
+                <div class="dir">Rua Vilanova</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href="https://www.google.com/maps/search/?api=1&query=Xatome%2C%20Rua%20Vilanova%2C%2036880%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Arela</div>
+                <div class="dir">Lugar As Touzosas</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://www.google.com/maps/search/?api=1&query=Arela%2C%20Lugar%20As%20Touzosas%2C%209%2C%2036883%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Casa Eligio</div>
+                <div class="dir">Lugar Carmen 2</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://www.google.com/maps/search/?api=1&query=Casa%20Eligio%2C%20Lugar%20Carmen%2C%202%2C%2036888%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Doner kebab DKE</div>
+                <div class="dir">Rua Progreso 107</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://www.google.com/maps/search/?api=1&query=Doner%20kebab%20DKE%20Caniza%2C%20Rua%20Progreso%2C%20107%2C%2036880%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Hammond</div>
+                <div class="dir">A Cañiza</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://www.google.com/maps/search/?api=1&query=HAMMOND%20s.l%2C%20A%20Caniza%2C%20PONTEVEDRA%2C%20Espana" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">O Chiringuito da Avoa</div>
+                <div class="dir">Rua Progreso 86</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://www.google.com/maps/search/?api=1&query=O%20Chiringuito%20da%20Avoa%2C%20Rua%20Progreso%2C%2086%2C%2036880%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Hosteleria">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Hosteleria</div>
+                <div class="nom">Os do Resero</div>
+                <div class="dir">Carretera Creciente Bajo</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://www.google.com/maps/search/?api=1&query=Os%20Do%20Resero%2C%20Carretera%20Creciente%20Bajo%2C%2036880%20A%20Caniza%2C%20Pontevedra%2C%20Espana" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+
+
+
+<div class="tarjeta" data-categoria="Alojamiento">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alojamiento</div>
+                <div class="nom">Finca Briabi</div>
+                <div class="dir">Rua Progreso 131</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/Cba8bNzdnZQsUXuS7" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alojamiento">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alojamiento</div>
+                <div class="nom">Apartamentos Galicia</div>
+                <div class="dir">Rua Otero Pedraio 15</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/vBADCX2RVzoiGT376" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Dia</div>
+                <div class="dir">Rua Otero Pedraio 4</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/vQ3xAFhyihrLiYUo9" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Eroski</div>
+                <div class="dir">Rua Progreso 107</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/sX4eBj6bHnJBoh2H9" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Supermercado Plenus</div>
+                <div class="dir">Rua Silleda 4</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/9UDG6BduZKTPRSV29" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Tienda Supercor</div>
+                <div class="dir">Autovia de las Rias Bajas</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/mfUhGAie73LjemJG7" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Autoservicio Maria</div>
+                <div class="dir">Rua do Carme 4</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/bHTx1axWku1CHeBa6" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Supermercado Tomas</div>
+                <div class="dir">A Carqueixa</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/veNm6oEiapKex8Uj9" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Alimentacion Touzosas</div>
+                <div class="dir">A Cañiza</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/ayb9yaQqGG7koXmJ9" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Alimentacion">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Alimentacion</div>
+                <div class="nom">Spar</div>
+                <div class="dir">Rua Silleda 4</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/U664ZqRrLhXX3qZX6" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Farmacia">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Farmacia</div>
+                <div class="nom">Farmacia Alvarez Lozada</div>
+                <div class="dir">Travesia do Progreso 56</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/dsHYxzVJpTm6zqbz8" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Farmacia">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Farmacia</div>
+                <div class="nom">Farmacia Sonia Mera</div>
+                <div class="dir">Rua Oriente 3</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/2uPbi56Yk7qQDixV9" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+<div class="tarjeta" data-categoria="Farmacia">
+            <div>
+                <div class="pob">A CAÑIZA</div>
+                <div class="cat">Farmacia</div>
+                <div class="nom">Farmacia Valeixe</div>
+                <div class="dir">Moñoteira de Abaixo 14</div>
+                
+            </div>
+            <div>
+                <a class="btn-mapa" href=  "https://maps.app.goo.gl/vuFyVK9Yvn4t8Lc7A" target="_blank" rel="noopener">VER MAPA</a>
+            </div>
+         </div>
+
+
 </div>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
